@@ -18,4 +18,11 @@
 
 [CyclicBarrierDemo](https://github.com/renchunxiao/java-concurrent-learn/blob/master/src/main/java/com/rcx/concurrent/barrier/CyclicBarrierDemo.java)
 
-### 
+### Semaphore
+
+> 一个计数信号量。从概念上讲，信号量维护了一个许可集。如有必要，在许可可用前会阻塞每一个 acquire()，然后再获取该许可。每个 release() 添加一个许可，从而可能释放一个正在阻塞的获取者。但是，不使用实际的许可对象，Semaphore 只对可用许可的号码进行计数，并采取相应的行动。
+
+> Semaphore 通常用于限制可以访问某些资源（物理或逻辑的）的线程数目。
+
+[模拟阻塞容器 Demo](https://github.com/renchunxiao/java-concurrent-learn/blob/master/src/main/java/com/rcx/concurrent/semaphore/BounderHashSet.java)
+[模拟资源池](https://github.com/renchunxiao/java-concurrent-learn/blob/master/src/main/java/com/rcx/concurrent/semaphore/Pool.java)
