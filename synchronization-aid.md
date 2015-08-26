@@ -25,4 +25,5 @@
 > Semaphore 通常用于限制可以访问某些资源（物理或逻辑的）的线程数目。
 
 [模拟阻塞容器 Demo](https://github.com/renchunxiao/java-concurrent-learn/blob/master/src/main/java/com/rcx/concurrent/semaphore/BounderHashSet.java)
-[模拟资源池](https://github.com/renchunxiao/java-concurrent-learn/blob/master/src/main/java/com/rcx/concurrent/semaphore/Pool.java)
+
+[模拟资源池 Demo](https://github.com/renchunxiao/java-concurrent-learn/blob/master/src/main/java/com/rcx/concurrent/semaphore/Pool.java)
